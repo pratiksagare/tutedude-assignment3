@@ -1,0 +1,52 @@
+[
+    {
+        "shoeId": "NK001",
+        "name": "Nike Air Force 1 '07",
+        "price": 109.99
+    },
+    {
+        "shoeId": "NK002",
+        "name": "Nike Air Max 270",
+        "price": 149.99
+    },
+    {
+        "shoeId": "NK003",
+        "name": "Nike Dunk Low Retro",
+        "price": 119.99
+    },
+    {
+        "shoeId": "NK004",
+        "name": "Nike Air Zoom Pegasus 40",
+        "price": 129.99
+    },
+    {
+        "shoeId": "NK005",
+        "name": "Nike React Infinity Run Flyknit 3",
+        "price": 159.99
+    },
+    {
+        "shoeId": "NK006",
+        "name": "Nike Blazer Mid '77 Vintage",
+        "price": 99.99
+    },
+    {
+        "shoeId": "NK007",
+        "name": "Nike ZoomX Vaporfly NEXT 2",
+        "price": 249.99
+    },
+    {
+        "shoeId": "NK008",
+        "name": "Nike Metcon 9",
+        "price": 139.99
+    },
+    {
+        "shoeId": "NK009",
+        "name": "Nike Air Huarache",
+        "price": 119.99
+    },
+    {
+        "shoeId": "NK010",
+        "name": "Nike Free RN 5.0",
+        "price": 99.99
+    }
+]
