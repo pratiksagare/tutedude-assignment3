@@ -1,4 +1,7 @@
+import { useState } from "react";
+
 const CartCard = ({ shoe, addToCart, removeFromCart }) => {
+    const [loaded, setLoaded] = useState(false);
     const handleRemoveFromCart = () => {
         removeFromCart(shoe.shoeId);
     }
@@ -17,6 +20,9 @@ const CartCard = ({ shoe, addToCart, removeFromCart }) => {
             <img
                 src={`images/${shoe.name}.jpg`}
                 alt={shoe.name}
+                loading="lazy"
+                onLoad={() => setLoaded(true)}
+                className={`fancy-image ${loaded ? "loaded" : ""}`}
                 style={{
                     width: "80px",
                     height: "80px",

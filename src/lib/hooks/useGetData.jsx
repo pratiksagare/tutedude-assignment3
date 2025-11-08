@@ -2,10 +2,9 @@ import { useEffect, useState } from "react";
 
 const useGetData = () => {
     const [data, setData] = useState([]);
-    const [loading, setLoading] = useState(false);
+    const [loading, setLoading] = useState(true);
     const [error, setError] = useState(null);
     const fetchData = async () => {
-        setLoading(true);
         try {
             const response = await fetch("/data.json");
             const result = await response.json();

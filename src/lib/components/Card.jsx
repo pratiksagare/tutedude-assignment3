@@ -1,11 +1,17 @@
+import { useState } from "react";
+
 const Card = ({ shoe, addToCart }) => {
+    const [loaded, setLoaded] = useState(false);
     const handleAddToCart = () => {
         addToCart(shoe);
     }
     return (
         <div style={{ display: "flex", flexDirection: `column`, borderBottom: "1px solid", paddingBottom: "0.5rem" }}>
             <div>
-                <img src={`images/` + shoe.name + `.jpg`} alt={shoe.name} style={{ width: "100%", height: "200px", objectFit: "cover", userSelect: "none" }} />
+                <img src={`images/` + shoe.name + `.jpg`} alt={shoe.name} style={{ width: "100%", height: "200px", objectFit: "cover", userSelect: "none" }}
+                    loading="lazy"
+                    onLoad={() => setLoaded(true)}
+                    className={`fancy-image ${loaded ? "loaded" : ""}`} />
             </div>
             <div style={{ display: "flex", flexDirection: "column", width: "100%", padding: "0.8rem 0.3rem" }}>
                 <h4 className="shoe-name-product stack-sans-notch">{shoe.name}</h4>
